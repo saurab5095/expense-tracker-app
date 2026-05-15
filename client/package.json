@@ -2,7 +2,7 @@
   "name": "client",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://saurab5095.github.io/expense-tracker",
+  "homepage": "https://saurab5095.github.io/expense-tracker-app",
   "type": "module",
 "scripts": {
   "dev": "vite",
